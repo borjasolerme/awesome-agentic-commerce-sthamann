@@ -2,7 +2,7 @@
 
 > A curated list of the protocols, SDKs, payment providers, open source implementations, research and current developments behind agentic commerce: AI agents that discover, compare and buy on behalf of people and businesses ([what is agentic commerce?](https://www.agentic-commerce.sh/en/guides/what-is-agentic-commerce/)). Updated daily. Vendor-neutral: it covers protocols, payments, agents, research and standards, not shop systems.
 
-Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-11-09**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-02**.
+Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-11-09**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-03**.
 
 ## Contents
 
@@ -272,6 +272,7 @@ Where the open standards behind agentic commerce are developed.
 
 Announcements from the last weeks, each with the original source and a short analysis for merchants.
 
+- **2026-12-03** · [NIQ and Similarweb launch Agentic Commerce Measurement for AI shopping](https://nielseniq.com/global/en/news-center/2026/niq-and-similarweb-advance-agentic-commerce-measurement/) · [Analysis](https://www.agentic-commerce.sh/en/news/niq-similarweb-agentic-commerce-measurement/)
 - **2026-12-02** · [OpenAI brings dots to ChatGPT Plus and to Europe: what shops should test now](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/) · [Analysis](https://www.agentic-commerce.sh/en/news/openai-dots-chatgpt-plus-europa/)
 - **2026-12-02** · [Shopware releases Agentic Commerce 1.5.0, the first version without the beta label](https://github.com/shopware/agentic-commerce/releases/tag/1.5.0) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-agentic-commerce-1-5-0-ohne-beta/)
 - **2026-12-02** · [Shopware starts moving its Agentic Commerce extension to UCP PHP SDK v1](https://github.com/shopware/agentic-commerce/pull/399) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-ucp-php-sdk-v1-umstieg/)
